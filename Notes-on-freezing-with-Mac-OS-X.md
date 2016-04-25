@@ -20,6 +20,33 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
 * `brew install python`
 * `pip install --upgrade pip setuptools matplotlib`
 
+## Install WxPython
+
+* There is a [known issue](http://trac.wxwidgets.org/ticket/17203) in installing the official package from: https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/ 
+* A working solution is to follow [these instructions](http://davixx.fr/blog/2016/01/25/wxpython-on-os-x-el-capitan/) or you can try to use the [package](https://bitbucket.org/ccomjhc/hyo_bag/downloads/wxPython3.0-osx-cocoa-py2.7.pkg) that was created based on them.
+
+## Install shapely
+
+* first install: `brew install geos`
+* `pip install https://github.com/Toblerity/Shapely/archive/master.zip`
+
+## Install libxml2 (for lxml)
+
+* `brew install libxml2`
+* set the headers for lxml:
+    * `sudo mkdir /usr/include`
+    * `sudo ln -s /usr/local/Cellar/libxml2/2.9.3/include/libxml2 /usr/include/libxml2`
+
+## Install hdf5 and gdal
+
+* `brew install homebrew/science/hdf5 gdal`
+
+## Install cartopy
+
+* first install: `brew install proj`
+* `pip install cartopy[plotting]`
+
 # HDF Compass installation
 
 * clone the `HDF Compass` repository (e.g., with `SourceTree`)
+* install it in dev mode: `pip install -e .`
