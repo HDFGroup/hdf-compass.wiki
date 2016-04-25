@@ -50,3 +50,12 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
 
 * clone the `HDF Compass` repository (e.g., with `SourceTree`)
 * install it in dev mode: `pip install -e .`
+* test if it works: `python HDFCompass.py`
+
+# HDF Compass freezing
+
+* `pip install pyinstaller`
+* `pip install --upgrade setuptools==19.2`
+* `pyinstaller --clean -y HDFCompass.1folder.spec`
+* test if it works: `./dist/HDFCompass.app/Contents/MacOS/HDFCompass_0.6.0b3`
+* finally execute: `appdmg freeze/spec.json dist/HDFCompass.dmg` 
