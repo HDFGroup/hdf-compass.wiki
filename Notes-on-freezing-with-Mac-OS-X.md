@@ -10,7 +10,7 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
     * `defaults write com.apple.finder AppleShowAllFiles TRUE`
     * `killall Finder`
 * create a `~/.profile` file with this content: `export PATH=/usr/local/bin:/usr/local/sbin:$PATH`
-* install `appdmg`, `brew install node` then `npm install -g appdmg`
+* install `appdmg`: `brew install node` then `npm install -g appdmg`
 * optionally, `brew install pkg-config`
 * close and reopen the terminal
 * test if the current `brew` installation has issues: `brew doctor`
