@@ -46,6 +46,10 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
 * first install: `brew install proj`
 * `pip install cartopy[plotting]`
 
+## Install BAG
+
+* `pip install hydroffice.bag`
+
 # HDF Compass installation
 
 * clone the `HDF Compass` repository (e.g., with `SourceTree`)
