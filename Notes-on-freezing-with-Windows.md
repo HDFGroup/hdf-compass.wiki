@@ -4,7 +4,7 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
 # Python Installation
 
 * install Anaconda from https://www.continuum.io/downloads.
-* From Anaconda prompt: `conda install --upgrade pip setuptools matplotlib wxpython shapely`
+* From Anaconda prompt: `conda install --upgrade pip setuptools matplotlib wxpython xml pydap gdal=1.11 `
 
 ## Install WxPython
 
@@ -13,7 +13,6 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
 
 ## Install shapely
 
-* first install: `brew install geos`
 * `pip install https://github.com/Toblerity/Shapely/archive/master.zip`
 * conda install -c scitools cartopy
  
@@ -31,6 +30,7 @@ The notes assume a ideally clean machine, and they guide you to create a setup t
 
 * `pip install pyinstaller`
 * `pip install --upgrade setuptools==19.2`
+* Update HDFCompass.1file.spec with path to mkl dlls: ``` a.binaries + [('my_lib.dll', 'path/to/dll', 'BINARY')]```
 * `pyinstaller --clean -y --hiddenimport-FixTk HDFCompass.1file.spec`
 * test if it works: `./dist/HDFCompass_0.6.0b3`
  
